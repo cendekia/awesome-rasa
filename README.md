@@ -19,6 +19,8 @@
 - [Chatette](https://github.com/SimGus/Chatette) - A powerful dataset generator for Rasa NLU, inspired by Chatito.
 - [Chatito](https://github.com/rodrigopivi/Chatito) - Generate datasets for AI chatbots, NLP tasks, named entity recognition or text classification models using a simple DSL.
 - [Rasa Chatter](https://github.com/cendekia/rasa-chatter) - A command line tool to generate, manage, convert, and even train conversation from simgus/chatette dataset to Rasa NLU format.
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense. [MIT]
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update. [MIT]
 
 ## Documentation
 - [Rasa](https://rasa.com/docs/rasa) - The official Rasa documentation.
